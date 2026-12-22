@@ -22,7 +22,9 @@ Inference times cover the classifier stage only. Dense, KAN and the baselines we
 
 ## Dataset
 Corn Leaf Disease dataset (Mendeley Data): https://doi.org/10.17632/hmkd6nbngr.1
+
 Five classes: Common Rust, Corn Leaf Blight, Gray Leaf Spot, Healthy and Insects Damage (12,395 images).
+
 Download the dataset and extract it into the project folder before running the notebooks.
 
 ## How to run
